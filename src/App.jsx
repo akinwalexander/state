@@ -1,5 +1,6 @@
 import React, { Component } from "react";
 
+// class-based component
 class App extends Component {
   constructor(props) {
     super(props);
@@ -15,6 +16,7 @@ class App extends Component {
     };
   }
 
+  // Lifecycle method to start the timer
   componentDidMount() {
     this.intervalId = setInterval(() => {
       this.setState((prevState) => ({
@@ -27,6 +29,7 @@ class App extends Component {
     clearInterval(this.intervalId);
   }
 
+  // Method to toggle profile visibility
   toggleShow = () => {
     this.setState((prevState) => ({
       shows: !prevState.shows,
